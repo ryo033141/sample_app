@@ -9,7 +9,7 @@ gem 'bcrypt', '3.1.18'
 # gem "bootstrap", "~> 5.3.3"
 gem "sprockets-rails"
 gem "sass-rails"
-gem 'bootstrap-sass', '3.3.7'
+gem 'bootstrap-sass', '3.4.1'
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
